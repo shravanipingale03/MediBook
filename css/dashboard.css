@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f7ff;
+    color: #172b4d;
+    min-height: 100vh;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: #1675dc;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #334155;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1675dc;
+}
+
+/* Dashboard */
+
+.dashboard {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+.dashboard h1 {
+    font-size: 34px;
+    color: #172b4d;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Appointment Table */
+
+.table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 70, 130, 0.08);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th {
+    background: #eaf4ff;
+    padding: 18px;
+    color: #1675dc;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 20px 18px;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 14px;
+    color: #334155;
+}
+
+tbody tr:hover {
+    background: #f8fbff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Appointment Status */
+
+.status {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pending {
+    background: #fff4d6;
+    color: #a16207;
+}
+
+.confirmed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Book Appointment Button */
+
+.btn {
+    display: inline-block;
+    background: #1675dc;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #075bb8;
+}
+
+/* Cancel Button */
+
+.cancel-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancel-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* Notification */
+
+.notification {
+    background: #eaf4ff;
+    color: #174e91;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.no-action {
+    color: #94a3b8;
+}
+
+/* Empty Appointments */
+
+.empty-state {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.empty-state h3 {
+    color: #172b4d;
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    color: #64748b;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 18px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .dashboard {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .dashboard h1 {
+        font-size: 26px;
+    }
+
+    .table-container {
+        padding: 15px;
+    }
+}

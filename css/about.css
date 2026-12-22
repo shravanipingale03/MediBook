@@ -1,0 +1,138 @@
+.about-hero {
+    background: linear-gradient(135deg, #eaf6ff, #cfe7ff);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about-hero h1 {
+    color: #172b4d;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1250px;
+    margin: auto;
+    padding: 70px 30px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #172b4d;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #1675dc;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about-btn:hover {
+    background: #075bb8;
+}
+
+.why-us {
+    background: #f1f7ff;
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 32px;
+    color: #172b4d;
+    margin-bottom: 35px;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 25px rgba(0, 80, 150, 0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card span {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.feature-card h3 {
+    color: #172b4d;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+
+    .about-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+}

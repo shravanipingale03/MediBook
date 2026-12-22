@@ -1,0 +1,107 @@
+.doctor-form {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0, 70, 130, 0.08);
+}
+
+.doctor-form h2 {
+    color: #172b4d;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.doctor-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.doctor-form input,
+.doctor-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 14px;
+    outline: none;
+}
+
+.doctor-form input:focus,
+.doctor-form select:focus {
+    border-color: #1675dc;
+    box-shadow: 0 0 0 3px rgba(22, 117, 220, 0.1);
+}
+
+.save-btn {
+    background: #1675dc;
+    border: none;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background: #075bb8;
+}
+
+.cancel-edit {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 14px;
+    margin-left: 15px;
+}
+
+.doctor-photo {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.table-heading {
+    font-size: 22px;
+    color: #172b4d;
+    margin-bottom: 20px;
+}
+
+.edit-btn {
+    display: inline-block;
+    background: #eaf4ff;
+    color: #1675dc;
+    padding: 9px 16px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.edit-btn:hover {
+    background: #1675dc;
+    color: white;
+}
+
+@media (max-width: 1000px) {
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}

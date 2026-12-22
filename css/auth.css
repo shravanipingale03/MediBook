@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eaf6ff, #cfe7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.auth-container {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 80, 150, 0.12);
+}
+
+.logo {
+    color: #1675dc;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #172b4d;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #f8fafc;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #1675dc;
+    box-shadow: 0 0 0 3px rgba(22, 117, 220, 0.1);
+    background: white;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #1675dc;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #075bb8;
+}
+
+.bottom-text {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 22px;
+}
+
+a {
+    color: #1675dc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.home-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.message {
+    background: #eaf4ff;
+    color: #174e91;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message:empty {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 25px;
+    }
+}
